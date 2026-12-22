@@ -65,7 +65,10 @@
 
 ### 开源协议
 
-本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`LicenseRef-MITNC-1.0`，详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。除协议第 2 条排除的实体（Anthropic, PBC 及其关联方与 Claude 相关系统）外，向所有个人与组织授予完整 MIT 许可。
+- **本项目自有源码**：采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`LicenseRef-MITNC-1.0`，详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。除协议第 2 条排除的实体（Anthropic, PBC 及其关联方与 Claude 相关系统）外，向所有个人与组织授予完整 MIT 许可。
+- **第三方组件声明**：分发版本（如 APK）中动态链接的第三方库仍严格遵循其各自原始协议，不受本项目 MITNC 条款限制，详见 **[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)**：
+  - **FFmpeg / FFmpegKit (`ffmpeg-kit-full`)**：[LGPL v3.0](https://www.gnu.org/licenses/lgpl-3.0.txt)（源码：[FFmpeg](https://ffmpeg.org/download.html)）
+  - **AndroidX / Jetpack Compose / Media3 / Coil / Kotlin**：[Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)
 
 ---
 
@@ -110,4 +113,7 @@
 
 ### License
 
-This project is licensed under the **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)** (`LicenseRef-MITNC-1.0`, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — standard MIT permissions granted to everyone except Excluded Parties (Anthropic, PBC, its affiliates, and Claude-related systems as defined in Section 2).
+- **Project Source Code**: Licensed under the **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)** (`LicenseRef-MITNC-1.0`, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — standard MIT permissions granted to everyone except Excluded Parties (Anthropic, PBC, its affiliates, and Claude-related systems as defined in Section 2).
+- **Third-Party Components**: Third-party libraries dynamically linked or bundled in distributed builds (such as APK releases) remain governed by their respective original licenses and are not restricted by MITNC-1.0. See **[THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)** for full details:
+  - **FFmpeg / FFmpegKit (`ffmpeg-kit-full`)**: [LGPL v3.0](https://www.gnu.org/licenses/lgpl-3.0.txt) (Source: [FFmpeg](https://ffmpeg.org/download.html))
+  - **AndroidX / Jetpack Compose / Media3 / Coil / Kotlin**: [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)
