@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="#中文文档">中文</a> · <a href="#english">English</a> · <a href="./LICENSE">License (MIT-NC)</a>
+  <a href="#中文文档">中文</a> · <a href="#english">English</a> · <a href="./LICENSE">License (MITNC-1.0)</a>
 </p>
 
 ---
@@ -65,7 +65,7 @@
 
 ### 开源协议
 
-本项目采用 **[MIT Non-Commercial License (MIT-NC)](./LICENSE)** 协议开源，**仅限非商业用途**。如需商业使用请联系版权所有者获得书面授权。
+本项目采用 **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)**（`LicenseRef-MITNC-1.0`，详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。除协议第 2 条排除的实体（Anthropic, PBC 及其关联方与 Claude 相关系统）外，向所有个人与组织授予完整 MIT 许可。
 
 ---
 
@@ -110,4 +110,4 @@
 
 ### License
 
-This project is licensed under the **[MIT Non-Commercial License (MIT-NC)](./LICENSE)** — **non-commercial use only**. Please contact the copyright holder for commercial licensing inquiries.
+This project is licensed under the **[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)** (`LicenseRef-MITNC-1.0`, see [the-shop/mitnc](https://github.com/the-shop/mitnc)) — standard MIT permissions granted to everyone except Excluded Parties (Anthropic, PBC, its affiliates, and Claude-related systems as defined in Section 2).
